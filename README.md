@@ -19,6 +19,7 @@ A plain, checked list of every iPhone app we know of that removes Instagram Reel
 ## Quick answer
 
 - **Free, nothing to buy, keeps DMs:** [StillTabs](https://apps.apple.com/us/app/id6761367777) and [FeedOff](https://apps.apple.com/us/app/id6815511380). Both have no in-app purchases at all.
+- **Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: choose Instagram's feed.** A Home | Latest switcher at the top of the feed; Latest opens Instagram's Following feed (only accounts you follow, newest first), and StillTabs remembers the choice. Also coming: accounts stay separate, so adding a second account never signs you out of the first.
 - **You need TikTok too:** [minulo](https://apps.apple.com/us/app/id6809352229) (basic hiding is free, Pro is paid).
 - **You want to keep the official Instagram and YouTube apps:** [Scroll Less](https://apps.apple.com/us/app/id6741134096), which blocks Reels and Shorts in the official apps only while an iOS screen broadcast is running, and sells Premium ($4.99 to $49.99). It can also open Instagram, YouTube and Reddit inside its own app.
 - **You already use Instagram and YouTube in Safari:** [Slowth](https://apps.apple.com/us/app/id6764140763), a Safari extension with optional tips in the app that unlock nothing, or the Safari extension of [Nope](https://apps.apple.com/us/app/id6768192042), which is now mainly its own app with Instagram and YouTube inside (nothing to buy).
@@ -26,7 +27,7 @@ A plain, checked list of every iPhone app we know of that removes Instagram Reel
 
 ## The four ways an iPhone app can block Reels
 
-iOS doesn't let one app change how another app looks, so every Reels blocker uses one of four workarounds. The type matters more than the brand.
+No iOS app can change what the official Instagram or YouTube apps show. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth with its optional screen-recording mode, watch the screen for short videos and then have Screen Time block the entire app. So every Reels blocker uses one of four workarounds, and apps that keep your DMs while removing Reels open the platforms inside their own app. The type matters more than the brand.
 
 | Type | How it works | DMs | Examples |
 |---|---|---|---|
@@ -107,7 +108,7 @@ A high score doesn't make an app the right one for you: Nope scores 12/14 but co
 
 ## Without installing anything
 
-- **Instagram:** tap the Instagram logo and choose Following to see only people you follow (it resets to Home next time). [Instagram Help](https://about.instagram.com/blog/announcements/favorites-and-following)
+- **Instagram:** tap the Instagram logo and choose Following to see only people you follow (it resets to Home next time). [Instagram Help](https://about.instagram.com/blog/announcements/favorites-and-following) Coming in StillTabs 1.3.2 (with Apple for review, expected in the next few days): a Home | Latest switcher whose Latest option opens the Following feed and is remembered.
 - **YouTube:** set the Shorts feed limit to zero in Settings; adults can dismiss the reminder. [YouTube Help](https://support.google.com/youtube/answer/16671528?hl=en)
 - **Screen Time:** limits whole apps, so DMs go too. [Apple Support](https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios)
 
