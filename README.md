@@ -47,7 +47,7 @@ Sorted by type, then by how much is free. Prices are the in-app purchase list on
 | [minulo](https://apps.apple.com/us/app/id6809352229) | Own app | Free download; basic hiding free | Pro $9.99 a month or $39.99 a year | Data Not Linked to You | Yes |
 | [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Own app; blockers plus scroll friction | Free download; blockers free | $4.99 a month or $39.99 a year | Data Not Linked to You | Yes |
 | [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Own app | Free download | From $1.99 a month; $29.99 lifetime | Data Not Linked to You | Yes |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Own app; can also block the official apps | Subscription required for new users | $6.99 a month to $47.90 a year (its terms: $9.99 a month or $29.99 a year) | **Data Used to Track You** | Yes |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Own app; can also block the official apps | Requires a subscription to start for new users (since 16 November 2026) | $6.99 a month to $47.90 a year (its terms: $9.99 a month or $29.99 a year) | **Data Used to Track You** | Yes |
 | [Dull](https://apps.apple.com/us/app/id6759723829) | Own app with time limits | Free download | $3.99 a month to $79.99 lifetime | **Data Used to Track You** | Yes |
 | [LoomWeb](https://apps.apple.com/us/app/id6754727620) | Own browser | Free download | Pro $2.99 a month to $49.99 lifetime | Data Not Linked to You | Not checked |
 | [snowscroll](https://apps.apple.com/us/app/id6778488660) | Own browser | Free download | Pro $9.99 to $69.99 | Data Not Linked to You | Not checked |
@@ -67,32 +67,32 @@ Sorted by type, then by how much is free. Prices are the in-app purchase list on
 
 How an app treats you, separate from how well it blocks: one point for each of 14 checks taken from the app's own App Store page, website, privacy policy and terms. `?` means we couldn't verify it, and it isn't counted against the app (so one sec is scored out of 13). iPhone Screen Time is part of iOS and isn't scored. The full answers and the source for every app are in [the CSV](data/apps.csv); the checks are in [score-checks.json](data/score-checks.json).
 
-| App | Score | Core free | Strictest mode free | No weekly plan | No converting trial | No ads | No tracking label | Analytics off by default | No ad trackers on site | English privacy policy | Own terms | No arbitration | No account | Updated in last 90 days | Runs on iOS 16 |
+| App | Score | Core free | Strictest mode free | No weekly plan | No converting trial | No ads or upsells | No tracking label | Analytics off by default | No ad trackers on site | English privacy policy | Own terms | No arbitration | No account | Updated in last 90 days | Runs on iOS 16 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **StillTabs** | 14/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | FeedOff | 13/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Slowth | 13/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Nope | 12/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| UNDOOMED | 11/14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Fluid Friction | 11/14 | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| one sec | 10/13 | ❌ | ? | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| snowscroll | 10/14 | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| ScrollGuard | 9/14 | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| minulo | 9/14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| ScreenZen | 9/14* | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| LoomWeb | 8/14 | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| #blockit | 8/14 | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Sociano | 7/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Slowth | 12/14 | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| UNDOOMED | 10/14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Fluid Friction | 10/14 | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| one sec | 9/13 | ❌ | ? | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| snowscroll | 9/14 | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| minulo | 8/14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| ScrollGuard | 8/14 | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| ScreenZen | 8/14* | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| LoomWeb | 7/14 | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| #blockit | 7/14 | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Dull | 6/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Scroll Less | 6/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ |
-| Opal | 5/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| SocialLite | 4/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Sociano | 6/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Scroll Less | 5/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ |
+| Opal | 4/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| SocialLite | 3/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
 
-\* ScreenZen scores 9/14 on 5 December 2026: its last App Store update (6 September 2026) turns 90 days old that day, so from 6 December it scores 8/14 unless it ships an update.
+\* ScreenZen scores 8/14 on 5 December 2026: its last App Store update (6 September 2026) turns 90 days old that day, so from 6 December it scores 7/14 unless it ships an update.
 
-What the checks mean: the thing you installed it for is free, and so is its strictest mode; no weekly billing or trial that turns into a charge; no ads; no "Data Used to Track You" label; analytics off unless you turn them on; the app's website loads no advertising trackers; a privacy policy you can read in English; its own terms of service; no arbitration clause or class-action waiver; no account needed; an App Store update in the last 90 days, because a blocker that isn't maintained stops working when Instagram and YouTube change; and support for iOS 16, so older iPhones aren't left out.
+What the checks mean: the thing you installed it for is free, and so is its strictest mode; no weekly billing or trial that turns into a charge; no ads or upsells; no "Data Used to Track You" label; analytics off unless you turn them on; the app's website loads no advertising trackers; a privacy policy you can read in English; its own terms of service; no arbitration clause or class-action waiver; no account needed; an App Store update in the last 90 days, because a blocker that isn't maintained stops working when Instagram and YouTube change; and support for iOS 16, so older iPhones aren't left out.
 
-**How "No ads" is judged:** no ads of its own, judged from the app's description, its website and its App Store privacy label (data used for "Third-Party Advertising" counts as ads). The age rating's "Advertising" item is not used, because it also covers ads that Instagram and YouTube show themselves.
+**No ads or upsells:** the app shows no ads and sells nothing inside it (no in-app purchases or subscriptions), so it never pitches a paid plan. Judged from the App Store's In-App Purchases list, plus the app's description, website and privacy label for ads. The age rating's "Advertising" item is not used, because it also covers ads that Instagram and YouTube show themselves.
 
 A high score doesn't make an app the right one for you: Nope scores 12/14 but covers only Instagram and YouTube, and Scroll Less is the only option that works in the official apps, as long as its screen broadcast keeps running. Use it together with the type table above.
 
