@@ -2,7 +2,7 @@
 
 A plain, checked list of every iPhone app we know of that removes Instagram Reels, YouTube Shorts and other short-video feeds, with **price, App Store privacy label, whether your DMs keep working and a 14-point pro-consumer score**. Facts come from each app's US App Store page.
 
-**Last checked: 8 November 2026** · Kept by the makers of StillTabs ([disclosure](#about-this-list)) · [Data as CSV](data/apps.csv) · [How to add or correct an app](CONTRIBUTING.md)
+**Last checked: 5 December 2026** · Kept by the makers of StillTabs ([disclosure](#about-this-list)) · [Data as CSV](data/apps.csv) · [How to add or correct an app](CONTRIBUTING.md)
 
 ## Contents
 
@@ -21,7 +21,7 @@ A plain, checked list of every iPhone app we know of that removes Instagram Reel
 - **Free, nothing to buy, keeps DMs:** [StillTabs](https://apps.apple.com/us/app/id6761367777) and [FeedOff](https://apps.apple.com/us/app/id6815511380). Both have no in-app purchases at all.
 - **You need TikTok too:** [minulo](https://apps.apple.com/us/app/id6809352229) (basic hiding is free, Pro is paid).
 - **You want to keep the official Instagram and YouTube apps:** [Scroll Less](https://apps.apple.com/us/app/id6741134096), which blocks Reels and Shorts in the official apps only while an iOS screen broadcast is running, and sells Premium ($4.99 to $49.99). It can also open Instagram, YouTube and Reddit inside its own app.
-- **You already use Instagram and YouTube in Safari:** [Nope](https://apps.apple.com/us/app/id6768192042) or [Slowth](https://apps.apple.com/us/app/id6764140763), Safari extensions (Nope has nothing to buy; Slowth sells optional extras).
+- **You already use Instagram and YouTube in Safari:** [Slowth](https://apps.apple.com/us/app/id6764140763), a Safari extension that sells optional extras, or the Safari extension of [Nope](https://apps.apple.com/us/app/id6768192042), which is now mainly its own app with Instagram and YouTube inside (nothing to buy).
 - **You want to block the whole app, not just Reels:** [ScreenZen](https://apps.apple.com/us/app/id1541027222) (free) or iPhone Screen Time.
 
 ## The four ways an iPhone app can block Reels
@@ -30,8 +30,8 @@ iOS doesn't let one app change how another app looks, so every Reels blocker use
 
 | Type | How it works | DMs | Examples |
 |---|---|---|---|
-| **Own app with the platforms inside** | Opens Instagram, YouTube and others inside its own app, with Reels and Shorts removed before you see them | Keep working | StillTabs, FeedOff, minulo, UNDOOMED, SocialLite, Dull, Fluid Friction |
-| **Safari extension** | Hides Reels and Shorts on the websites, in Safari only; switched on per site in Settings | Work on the website | Nope, Slowth, #blockit, ScrollGuard |
+| **Own app with the platforms inside** | Opens Instagram, YouTube and others inside its own app, with Reels and Shorts removed before you see them | Keep working | StillTabs, FeedOff, Nope, minulo, UNDOOMED, SocialLite, Dull, Fluid Friction |
+| **Safari extension** | Hides Reels and Shorts on the websites, in Safari only; switched on per site in Settings | Work on the website | Slowth, #blockit, ScrollGuard (Nope ships one too) |
 | **Screen broadcast** | You start an iOS broadcast (the screen-recording system) so the app can spot Reels inside the official apps; it has to keep running | Keep working | Scroll Less (which also opens the sites inside its own app) |
 | **Whole-app blocker** | Locks, delays or time-limits the entire app | Locked with everything else | Opal, one sec, ScreenZen, Screen Time |
 
@@ -43,18 +43,18 @@ Sorted by type, then by how much is free. Prices are the in-app purchase list on
 |---|---|---|---|---|---|
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | Own app | Free | None | Data Not Linked to You | Yes |
 | [FeedOff](https://apps.apple.com/us/app/id6815511380) | Own app; optional Screen Time shield | Free | None | Data Not Collected | Yes |
+| [Nope](https://apps.apple.com/us/app/id6768192042) | Own app (Instagram and YouTube); also Safari, Chrome and Firefox extensions | Free | None | **Data Linked to You** | Yes |
 | [minulo](https://apps.apple.com/us/app/id6809352229) | Own app | Free download; basic hiding free | Pro $9.99 a month or $39.99 a year | Data Not Linked to You | Yes |
 | [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Own app; blockers plus scroll friction | Free download; blockers free | $4.99 a month or $39.99 a year | Data Not Linked to You | Yes |
 | [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Own app | Free download | From $1.99 a month; $29.99 lifetime | Data Not Linked to You | Yes |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Own app; can also block the official apps | Free download | Pro up to $17.99 a month or $47.90 a year | **Data Used to Track You** | Yes |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Own app; can also block the official apps | Subscription required for new users | $6.99 a month to $47.90 a year (its terms: $9.99 a month or $29.99 a year) | **Data Used to Track You** | Yes |
 | [Dull](https://apps.apple.com/us/app/id6759723829) | Own app with time limits | Free download | $3.99 a month to $79.99 lifetime | **Data Used to Track You** | Yes |
 | [LoomWeb](https://apps.apple.com/us/app/id6754727620) | Own browser | Free download | Pro $2.99 a month to $49.99 lifetime | Data Not Linked to You | Not checked |
 | [snowscroll](https://apps.apple.com/us/app/id6778488660) | Own browser | Free download | Pro $9.99 to $69.99 | Data Not Linked to You | Not checked |
 | [Sociano](https://apps.apple.com/us/app/id6760568406) | Own browser plus app blocker | Free download | Pro $9.99 a week or $39.99 a year | **Data Linked to You** | Not checked |
-| [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Screen broadcast in the official apps, plus Instagram, YouTube and Reddit inside its own app | Free download | Premium $4.99 to $49.99 | Data Not Linked to You | Yes |
-| [Nope](https://apps.apple.com/us/app/id6768192042) | Safari extension (its website says the app can also open Instagram and YouTube itself) | Free | None | Data Not Collected | On the website |
+| [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Screen broadcast in the official apps, plus Instagram, YouTube and Reddit inside its own app | Free download | Premium $4.99 to $49.99 | **Data Linked to You** | Yes |
 | [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari extension | Free download | $0.99 to $8.99 (including a $8.99 Climbing Pass) | Data Not Collected | On the website |
-| [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari extension | 7-day trial | $0.99 a month or $3.99 a year | Data Not Collected | On the website |
+| [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari extension | 7-day trial | $1.99 a month or $7.99 a year | Data Not Collected | On the website |
 | [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari extension (iPhone) | Free download | Pro from $3.99 | Data Not Linked to You | On the website |
 | [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Pauses and limits whole apps | Free | Optional tips | Data Not Linked to You | No |
 | [one sec](https://apps.apple.com/us/app/id1532875441) | Pause before opening whole apps | Free download | Pro $6.99 a month to $99.99 lifetime | Data Not Linked to You | No |
@@ -65,32 +65,36 @@ Sorted by type, then by how much is free. Prices are the in-app purchase list on
 
 ## Pro-consumer score
 
-How an app treats you, separate from how well it blocks: one point for each of 14 checks taken from the app's own App Store page, website, privacy policy and terms. `?` means we couldn't verify it, and it isn't counted against the app (so some are scored out of 11). iPhone Screen Time is part of iOS and isn't scored. The full answers and the source for every app are in [the CSV](data/apps.csv); the checks are in [score-checks.json](data/score-checks.json).
+How an app treats you, separate from how well it blocks: one point for each of 14 checks taken from the app's own App Store page, website, privacy policy and terms. `?` means we couldn't verify it, and it isn't counted against the app (so one sec is scored out of 13). iPhone Screen Time is part of iOS and isn't scored. The full answers and the source for every app are in [the CSV](data/apps.csv); the checks are in [score-checks.json](data/score-checks.json).
 
 | App | Score | Core free | Strictest mode free | No weekly plan | No converting trial | No ads | No tracking label | Analytics off by default | No ad trackers on site | English privacy policy | Own terms | No arbitration | No account | Updated in last 90 days | Runs on iOS 16 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **StillTabs** | 14/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | FeedOff | 13/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Slowth | 13/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Nope | 12/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Nope | 12/14 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | UNDOOMED | 11/14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Fluid Friction | 11/14 | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
 | one sec | 10/13 | ❌ | ? | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | snowscroll | 10/14 | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | ScrollGuard | 9/14 | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| minulo | 8/14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| minulo | 9/14 | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| ScreenZen | 9/14* | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | LoomWeb | 8/14 | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
 | #blockit | 8/14 | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| ScreenZen | 8/14 | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Dull | 7/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Sociano | 6/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Sociano | 7/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Dull | 6/14 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Scroll Less | 6/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ |
 | Opal | 5/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| SocialLite | 4/14 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| SocialLite | 4/14 | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+
+\* ScreenZen scores 9/14 on 5 December 2026: its last App Store update (6 September 2026) turns 90 days old that day, so from 6 December it scores 8/14 unless it ships an update.
 
 What the checks mean: the thing you installed it for is free, and so is its strictest mode; no weekly billing or trial that turns into a charge; no ads; no "Data Used to Track You" label; analytics off unless you turn them on; the app's website loads no advertising trackers; a privacy policy you can read in English; its own terms of service; no arbitration clause or class-action waiver; no account needed; an App Store update in the last 90 days, because a blocker that isn't maintained stops working when Instagram and YouTube change; and support for iOS 16, so older iPhones aren't left out.
 
-A high score doesn't make an app the right one for you: Nope scores 12/14 and covers only Instagram and YouTube, mainly as a Safari extension, and Scroll Less is the only option that works in the official apps, as long as its screen broadcast keeps running. Use it together with the type table above.
+**How "No ads" is judged:** no ads of its own, judged from the app's description, its website and its App Store privacy label (data used for "Third-Party Advertising" counts as ads). The age rating's "Advertising" item is not used, because it also covers ads that Instagram and YouTube show themselves.
+
+A high score doesn't make an app the right one for you: Nope scores 12/14 but covers only Instagram and YouTube, and Scroll Less is the only option that works in the official apps, as long as its screen broadcast keeps running. Use it together with the type table above.
 
 ## How to choose
 
@@ -98,7 +102,7 @@ A high score doesn't make an app the right one for you: Nope scores 12/14 and co
 - **"I don't want to pay, ever."** StillTabs, FeedOff and Nope have nothing to buy. Many others are free to download but sell a subscription.
 - **"I keep opening Instagram out of habit."** Look for an app that can redirect the habit: StillTabs adds Home Screen icons named Instagram and YouTube that open it; minulo, SocialLite and FeedOff can use Screen Time to lock the official apps.
 - **"I need TikTok or Snapchat."** minulo covers TikTok. Check each app's list of platforms before installing.
-- **"Privacy matters most."** Check the label column. FeedOff, Nope, Slowth and #blockit say Data Not Collected.
+- **"Privacy matters most."** Check the label column. FeedOff, Slowth and #blockit say Data Not Collected.
 - **"I'm on Android."** Most apps here are iPhone only. ScrollGuard and AppBlock have Android versions.
 
 ## Without installing anything
@@ -119,7 +123,7 @@ These look relevant but we haven't verified prices and labels yet. Corrections a
 ## FAQ
 
 **What is the best free app to block Reels and Shorts on iPhone?**
-If "free" means nothing to buy at all: StillTabs or FeedOff, which both keep your DMs, or Nope if you use Safari. minulo and Fluid Friction are free for basic blocking and sell extras.
+If "free" means nothing to buy at all: StillTabs or FeedOff, which both keep your DMs, or Nope if you only need Instagram and YouTube. minulo and Fluid Friction are free for basic blocking and sell extras.
 
 **Can an app remove Reels inside the real Instagram app?**
 Not directly; iOS doesn't allow it. Scroll Less comes closest by watching the screen through a broadcast; it also offers the websites inside its own app. The other apps show Instagram inside their own app instead.
