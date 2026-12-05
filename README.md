@@ -21,7 +21,7 @@ A plain, checked list of every iPhone app we know of that removes Instagram Reel
 - **Free, nothing to buy, keeps DMs:** [StillTabs](https://apps.apple.com/us/app/id6761367777) and [FeedOff](https://apps.apple.com/us/app/id6815511380). Both have no in-app purchases at all.
 - **You need TikTok too:** [minulo](https://apps.apple.com/us/app/id6809352229) (basic hiding is free, Pro is paid).
 - **You want to keep the official Instagram and YouTube apps:** [Scroll Less](https://apps.apple.com/us/app/id6741134096), which blocks Reels and Shorts in the official apps only while an iOS screen broadcast is running, and sells Premium ($4.99 to $49.99). It can also open Instagram, YouTube and Reddit inside its own app.
-- **You already use Instagram and YouTube in Safari:** [Slowth](https://apps.apple.com/us/app/id6764140763), a Safari extension that sells optional extras, or the Safari extension of [Nope](https://apps.apple.com/us/app/id6768192042), which is now mainly its own app with Instagram and YouTube inside (nothing to buy).
+- **You already use Instagram and YouTube in Safari:** [Slowth](https://apps.apple.com/us/app/id6764140763), a Safari extension with optional tips in the app that unlock nothing, or the Safari extension of [Nope](https://apps.apple.com/us/app/id6768192042), which is now mainly its own app with Instagram and YouTube inside (nothing to buy).
 - **You want to block the whole app, not just Reels:** [ScreenZen](https://apps.apple.com/us/app/id1541027222) (free) or iPhone Screen Time.
 
 ## The four ways an iPhone app can block Reels
@@ -53,7 +53,7 @@ Sorted by type, then by how much is free. Prices are the in-app purchase list on
 | [snowscroll](https://apps.apple.com/us/app/id6778488660) | Own browser | Free download | Pro $9.99 to $69.99 | Data Not Linked to You | Not checked |
 | [Sociano](https://apps.apple.com/us/app/id6760568406) | Own browser plus app blocker | Free download | Pro $9.99 a week or $39.99 a year | **Data Linked to You** | Not checked |
 | [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Screen broadcast in the official apps, plus Instagram, YouTube and Reddit inside its own app | Free download | Premium $4.99 to $49.99 | **Data Linked to You** | Yes |
-| [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari extension | Free download | $0.99 to $8.99 (including a $8.99 Climbing Pass) | Data Not Collected | On the website |
+| [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari extension; built-in browser (beta, iOS 18.4+) | Free download | Optional tips, $0.99 to $8.99 (they unlock nothing) | Data Not Collected | On the website |
 | [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari extension | 7-day trial | $1.99 a month or $7.99 a year | Data Not Collected | On the website |
 | [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari extension (iPhone) | Free download | Pro from $3.99 | Data Not Linked to You | On the website |
 | [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Pauses and limits whole apps | Free | Optional tips | Data Not Linked to You | No |
