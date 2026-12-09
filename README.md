@@ -4,6 +4,8 @@ A plain, checked list of every iPhone app we know of that removes Instagram Reel
 
 **Last checked: 5 December 2026** · Kept by the makers of StillTabs ([disclosure](#about-this-list)) · [Data as CSV](data/apps.csv) · [How to add or correct an app](CONTRIBUTING.md)
 
+**On stilltabs.com:** [What is StillTabs?](https://stilltabs.com/about) · [19 Reels blockers compared](https://stilltabs.com/compare/) · [Free SocialLite alternative](https://stilltabs.com/compare/sociallite-alternative) · [Best free Reels blocker, no subscription](https://stilltabs.com/compare/best-free-reels-blocker-no-subscription) · [Turn off Instagram Reels](https://stilltabs.com/guides/turn-off-instagram-reels) · [Turn off YouTube Shorts](https://stilltabs.com/guides/turn-off-youtube-shorts) · [Instagram icon without Reels](https://stilltabs.com/guides/instagram-icon-without-reels)
+
 ## Contents
 
 - [Quick answer](#quick-answer)
